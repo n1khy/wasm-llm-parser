@@ -1,12 +1,12 @@
 [package]
-homepage = "https://github.com/nff747"
+homepage = "https://github.com/n1khy"
 name = "wasm-llm-parser"
 version = "0.1.0"
 edition = "2021"
-authors = ["Lunar Paradox", "nff747"]
+authors = ["Lunar Paradox", "n1khy"]
 description = "A tiny Rust->WASM drop-in parser that strips markdown and extracts code blocks for LLMs."
 license = "Apache-2.0"
-repository = "https://github.com/nff747/wasm-llm-parser"
+repository = "https://github.com/n1khy/wasm-llm-parser"
 readme = "README.md"
 
 [lib]
